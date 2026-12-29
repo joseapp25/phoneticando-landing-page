@@ -210,6 +210,7 @@ class ComponentFooter extends HTMLElement{
     font-size: 1.1rem;
     font-weight: 600;
     color: var(--sunset600);
+    font-family: var(--font-inter-tight);
 }
 
 .footer-subtitles {
