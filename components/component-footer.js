@@ -313,6 +313,28 @@ class ComponentFooter extends HTMLElement{
     fill: var(--sunset600);
 }
 </style>
+
+<style> /* DESKTOP */
+@media only screen and (min-width: 900px) {
+    .footer-inner-container {
+        max-width: 960px;
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        justify-content: space-between;
+        column-gap: 48px;
+        row-gap: 32px;
+    }
+
+    .footer-title-container,
+    .footer-copyright-outer-container {
+        grid-column: 1 / -1; /* span all 3 columns */
+    }
+
+    .footer-copyright-inner-container {
+        justify-content: center;
+    }
+}
+</style>
         `
     }
 }
