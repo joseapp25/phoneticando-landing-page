@@ -119,6 +119,13 @@
     transition-duration: 0.2s;
 }
 
+@media only screen and (min-width: 900px) {
+    .main-anchor {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
 .main-anchor:hover {
     background-color: var(--graycool0);
     color: var(--graycool1000);
