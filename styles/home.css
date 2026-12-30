@@ -94,6 +94,12 @@
     gap: 8px;
 }
 
+@media only screen and (min-width: 900px) {
+    .section-anchor-container {
+        max-width: 50vw;
+    }
+}
+
 .main-anchor {
     display: flex;
     align-items: center;
